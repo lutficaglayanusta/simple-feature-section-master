@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 16px;
+}
+body{
+    font-family: "Outfit", sans-serif;
+    background-color: #121826;
+}
+img{
+    max-width: 100%;
+    display: block;
+}
+h1{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: white;
+}
+h2{
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 1.5rem;
+}
+p{
+    color: white;
+    margin-bottom: 1.2rem;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.container ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.container ul li{
+    padding: 2rem;
+    background-color: #212936;
+    width: 33.33%;
+    border-radius: 10px;
+}
+.container img{
+    width: 100%;
+    border-radius: 10px;
+}
+.container .image{
+    width: 15%;
+    border-radius:50%;
+    padding: 0.5rem 0.75rem;
+    
+}
+.clap{
+    background-color: #FCEED8;
+    font-size: 1.25rem;
+}
+.ball{
+    background-color: #DEE9FC;
+    font-size: 1.25rem;
+}
+.message{
+    background-color: #FBE5E6;
+    font-size: 1.25rem;
+}
+.description{
+    text-align: center;
+    color: #9DA3AE;
+    margin: 2rem 0;
+}
+.container .info{
+    color: #D2D5DA;
+    width: 70%;
+}
+@media screen and (max-width: 600px){
+    .container{
+        max-width: 375px;
+    }
+    .container ul{
+        flex-direction: column;
+    }
+    .container ul li{
+        width: 90%;
+    }
+    .container .info{
+        width: 80%;
+    }
+    
+}
+@media screen and (min-width:768px) and (max-width:1158px) {
+    .container {
+        max-width: 768px;
+    }
+
+    .container ul {
+        flex-wrap: wrap;
+    }
+
+    .container ul li {
+        width: 45%;
+    }
+
+    .container .info {
+        width: 90%;
+    }
+}
